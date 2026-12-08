@@ -4,7 +4,7 @@
 
 ### Software Engineer: Full Stack, Mobile & Embedded Systems
 
-📍 Egypt, Cairo, Zahra el Maadi &nbsp;|&nbsp; 📧 [Mohamed.taha.eb@gmail.com](mailto:Mohamed.taha.eb@gmail.com) &nbsp;|&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/your-profile)
+📍 Egypt, Cairo, Zahra el Maadi &nbsp;|&nbsp; 📧 [Mohamed.taha.eb@gmail.com](mailto:Mohamed.taha.eb@gmail.com) &nbsp;|&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/mohamed-taha-98b73b428/)
 
 </div>
 
