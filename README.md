@@ -12,7 +12,7 @@
 
 ## 👨🏻‍💻 About Me
 
-Software Engineer with hands-on experience across the full stack and the hardware side of software. I build web and mobile applications with React, Next.js, and React Native, develop back-end services with Node.js and NestJS, and work with Docker and testing in my workflow. I also write firmware and integrate software with hardware and industrial systems, from reading datasheets to delivering working end-to-end products.
+Software Engineer focused on front-end development, building web and mobile applications with React, Next.js, and React Native. I also work on the back end with Node.js and NestJS, and use Docker and testing in my workflow. My strongest technical foundation is embedded systems: firmware, datasheets, and integrating software with hardware and industrial systems. I moved my career toward software, but that hardware depth still shapes how I build end-to-end products.
 
 - 🎓 Computer Engineering graduate (2025), Modern Academy, GPA 3.4
 - 🌐 Full-stack web and mobile development
